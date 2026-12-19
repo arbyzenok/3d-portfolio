@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;color:#242424;background:#fff;font:15px/1.4 system-ui,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(0,144px));gap:10px;padding:20px;align-items:start}
+.tile{display:grid;place-items:center;width:100%;aspect-ratio:1;border:1px solid #d5d5d5;border-radius:0;background:#f6f6f6;color:#555;padding:0;overflow:hidden;text-decoration:none}
+button.tile{cursor:pointer}
+.tile img{width:100%;height:100%;object-fit:contain;display:block}
+.tile svg{width:33px;height:33px;color:#777}
+button,select,input{font:inherit}
+button{color:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #246ad3;outline-offset:2px}
+.plus{font-size:38px;font-weight:300}
+.editor{margin:20px;max-width:38rem}
+.editor .grid{padding:0}
+.editor form{display:grid;gap:8px;margin:12px 0}
+.editor form[hidden],.editor [hidden]{display:none}
+.editor .inline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.editor .inline input{min-width:12rem;flex:1}
+.editor input{max-width:100%;min-width:0;padding:5px}
+.editor label{display:grid;gap:4px}
+.name-input{width:100%;margin-top:5px}
+.note{margin:0 20px}
+.note:empty{display:none}
+#editor-status{margin:10px 0}
+dialog{padding:0;border:1px solid #ccc;width:min(760px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px)}
+dialog::backdrop{background:#0007}
+.top{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 6px 14px;min-height:44px;gap:12px}
+#close{border:0;background:transparent;font-size:26px;cursor:pointer}
+#view{height:min(68dvh,580px);background:#eee}
+#view model-viewer{height:100%;width:100%;display:block}
+#view p{padding:12px;margin:0}
+@media(max-width:480px){.grid{grid-template-columns:repeat(auto-fill,minmax(0,100px));padding:12px;gap:8px}.editor{margin:12px}}
+#view iframe{display:block;width:100%;height:100%;border:0}
+.model-frame{background:#eee}
+.model-frame model-viewer{position:fixed;inset:0;width:100%;height:100%;display:block}
+.model-frame #feedback{margin:12px}

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Редактор · Pastecoder 3D</title><link rel="stylesheet" href="classic.css"></head>
+<body><main class="editor"><a href="./">Витрина</a>
+<form id="unlock" class="inline"><label for="key">Ключ GitHub</label><input id="key" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false" required><button>Открыть редактор</button></form>
+<p id="setup"><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Создать ключ GitHub</a>: только репозиторий <code>3d-portfolio</code>, разрешение <strong>Contents: Read and write</strong>. Ключ вводится здесь и не сохраняется после закрытия или обновления вкладки.</p>
+<p id="editor-status" role="status"></p><div id="tools" hidden><div id="grid" class="grid"></div>
+<form id="add" hidden><label>Модель (GLB до 25 МБ)<input id="glb" type="file" accept=".glb,model/gltf-binary" required></label>
+<label>Название<input id="new-name" type="text" maxlength="100" required></label>
+<label>Обложка (необязательно)<input id="poster" type="file" accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp"></label>
+<div class="inline"><button id="publish">Опубликовать</button><button type="button" id="cancel">Отмена</button></div></form></div></main>
+<script type="module" src="editor.js"></script></body></html>
