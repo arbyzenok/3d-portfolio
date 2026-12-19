@@ -1,5 +1,20 @@
 [
-  {"id":"fit","name":"FPV Goggles / Fit","model":"goggles-fit.glb","poster":"goggles-fit.png"},
-  {"id":"redline","name":"FPV Goggles / Redline","model":"goggles-redline.glb","poster":"goggles-redline.jpg"},
-  {"id":"controller","name":"FPV Controller","model":"controller.glb","poster":"controller.png"}
+  {
+    "id": "fit",
+    "name": "DJI",
+    "model": "goggles-fit.glb",
+    "poster": "goggles-fit.png"
+  },
+  {
+    "id": "redline",
+    "name": "FPV Goggles / Redline",
+    "model": "goggles-redline.glb",
+    "poster": "goggles-redline.jpg"
+  },
+  {
+    "id": "controller",
+    "name": "FPV Controller",
+    "model": "controller.glb",
+    "poster": "controller.png"
+  }
 ]
