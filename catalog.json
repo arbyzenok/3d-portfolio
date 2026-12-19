@@ -13,7 +13,7 @@
   },
   {
     "id": "controller",
-    "name": "FPV Controller",
+    "name": "DJI FPV Remote Controller 3",
     "model": "controller.glb",
     "poster": "controller.png"
   }
