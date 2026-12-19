@@ -9,7 +9,7 @@ function makeFrame(entry, thumbnail=false) {
   const iframe=document.createElement('iframe');
   iframe.title='3D: '+entry.name;
   iframe.setAttribute('sandbox','allow-scripts');
-  const params=new URLSearchParams({model:entry.model,name:entry.name});
+  const params=new URLSearchParams({v:'glb-cards',model:entry.model,name:entry.name});
   if(thumbnail){
     params.set('still','1');
     iframe.loading='lazy';
