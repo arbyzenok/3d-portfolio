@@ -16,5 +16,10 @@
     "name": "DJI FPV Remote Controller 3",
     "model": "controller.glb",
     "poster": "controller.png"
+  },
+  {
+    "id": "vest-6b45-r6",
+    "name": "6Б45 — бронежилет для Roblox R6",
+    "model": "EF-Vest-R6-Exact6B45.glb"
   }
 ]
